@@ -10,6 +10,11 @@ Keep new Google Cloud resources in the UK: the `gcp.resourceLocations` organisat
 | Dry run (default) | The same policy as `dry_run_spec`: violations are written to Cloud Audit Logs, nothing is blocked |
 | Cloud Logging settings (organisation or folder parent) | Log buckets of new projects are created in europe-west2 instead of the default location |
 
+## Registries
+
+- Terraform Registry: [oreondev/uk-data-residency/google](https://registry.terraform.io/modules/oreondev/uk-data-residency/google)
+- OpenTofu Registry: [oreondev/uk-data-residency/google](https://search.opentofu.org/module/oreondev/uk-data-residency/google)
+
 ## Usage
 
 ```hcl
@@ -49,4 +54,4 @@ A policy is evidence of a technical control, not a legal opinion on UK GDPR.
 
 ## Licence
 
-Apache 2.0.
+MIT. See [LICENSE](LICENSE).
